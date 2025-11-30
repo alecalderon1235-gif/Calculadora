@@ -1,0 +1,120 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background: linear-gradient(45deg, #f06291, #fffde7);   
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.calculator{
+    position: relative;
+    height: auto;
+    width: auto;
+    padding:20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(187, 130, 130);
+    background-color:#f7f5f5;
+    #dispaly{
+        color:#0a1e23;
+        margin: 0 10 px;
+        height: 120px;
+        width: auto;
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+        font-size: 30px;
+        margin-bottom: 20px;
+        font-weight: 800;
+    }
+    #equal{
+        height: 130px;
+    }
+    #Clear{
+        background-color: #ece7e7;
+        color: #f06291
+    }
+    .btn-number{
+        background-color: #ece7e7;
+        color: #15a5c9;    
+    }
+    .btn-operator{
+        background-color: #ece7e7;
+        color: #f06291;    
+    }
+    .btn-equal{
+        background-color: #15a5c9;
+        color: #ece7e7;    
+    }
+    /* Dark Theme */
+&.dark{ 
+    background-color: #888388;
+    #dispaly{
+        color:#ece7e7;
+        #clear{
+            background-color: #3e212e;
+            color: #f06291;
+        }
+        .btn-number{
+            background-color: #3e212e;
+            color: #15a5c9;  
+            font-weight: 600;  
+        }
+        .btn-operator{
+            background-color: #213e28;
+            color: #f06291;    
+        }
+        .btn-equal{
+            background-color: #1a6f84;
+            color: #ece7e7;    
+        }
+    }
+
+}
+}
+.theme-toggler{
+    position: absolute;
+    top:30px;
+    right:30px;
+    color:#15a5c9;
+    cursor: pointer;
+    z-index: 1;
+    &::before{
+        content:'';
+        position: absolute;
+        height:30px;
+        width:30px; 
+        top: 50%;
+        transform: translate(-50%, -50%);
+        border-radius: 50;
+        background-color: #ece7e7;
+        z-index: -1;
+    }
+}
+.theme-toggler .active{
+    color:#f06291;
+    &::before{
+        background-color: #b80e46;
+    }
+}
+button{
+    height: 60px;
+    width: 60px;
+    border: 0;
+    border-radius: 30px;
+    margin: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 200ms ease;
+    &:hover{
+        transform: scale(1.1);
+    }
+}
